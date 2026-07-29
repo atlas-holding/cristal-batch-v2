@@ -1,6 +1,6 @@
-# ${{ values.name }}
+# cristal-batch-v2
 
-${{ values.description }}
+cristal-batch-v2 service
 
 Déployé sur DxP -- golden path `devops/cron` (pattern `scheduled`).
 

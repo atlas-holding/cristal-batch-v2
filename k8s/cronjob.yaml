@@ -1,9 +1,9 @@
 apiVersion: batch/v1
 kind: CronJob
 metadata:
-  name: ${{ values.name }}
+  name: cristal-batch-v2
   labels:
-    app: ${{ values.name }}
+    app: cristal-batch-v2
     dxp.io/managed: "true"
 spec:
   # Toutes les 5 minutes par defaut -- valeur de demonstration, a ajuster
@@ -23,8 +23,8 @@ spec:
       template:
         metadata:
           labels:
-            app: ${{ values.name }}
-            backstage.io/kubernetes-id: ${{ values.name }}
+            app: cristal-batch-v2
+            backstage.io/kubernetes-id: cristal-batch-v2
         spec:
           restartPolicy: OnFailure
           nodeSelector:
@@ -35,8 +35,8 @@ spec:
             value: workload
             effect: NoSchedule
           containers:
-          - name: ${{ values.name }}
-            image: harbor.dxp/dxp/${{ values.name }}:latest
+          - name: cristal-batch-v2
+            image: harbor.harbor.svc.cluster.local/dxp/cristal-batch-v2:488874c
             imagePullPolicy: Always
             env:
             - name: BACKEND_URL
