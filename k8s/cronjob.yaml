@@ -36,7 +36,7 @@ spec:
             effect: NoSchedule
           containers:
           - name: cristal-batch-v2
-            image: harbor.harbor.svc.cluster.local/dxp/cristal-batch-v2:488874c
+            image: harbor.harbor.svc.cluster.local/dxp/cristal-batch-v2:ae1d9f1
             imagePullPolicy: Always
             env:
             - name: BACKEND_URL
