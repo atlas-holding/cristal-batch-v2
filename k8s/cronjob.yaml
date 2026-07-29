@@ -40,7 +40,7 @@ spec:
             imagePullPolicy: Always
             env:
             - name: BACKEND_URL
-              value: ""
+              value: "http://cristal-backend.cristal-backend-dev.svc.cluster.local"
             resources:
               requests:
                 cpu: 50m
